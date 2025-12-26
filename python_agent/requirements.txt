@@ -1,0 +1,3 @@
+PyYAML>=6.0
+python3-inotify>=1.0.0
+python-daemon>=3.0.0

@@ -1,0 +1,18 @@
+{
+  "name": "siem_db",
+  "tuples_limit": 1000,
+  "structure": {
+    "security_events": {
+      "agent_id": "str",
+      "timestamp": "str",
+      "hostname": "str",
+      "source": "str",
+      "event_type": "str",
+      "severity": "str",
+      "user": "str",
+      "process": "str",
+      "command": "str",
+      "raw_log": "str"
+    }
+  }
+}

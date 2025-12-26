@@ -1,0 +1,13 @@
+server:
+  host: "127.0.0.1"
+  port: 8080
+
+logging:
+  agent_id: "agent-ubuntu-01"
+  sources:
+    - auditd
+    - syslog
+    - auth_log
+    - bash_history
+  send_interval: 30
+  batch_size: 100
